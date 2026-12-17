@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "si-ota-updater"
+version = "0.1.0"
+description = "Windows BLE OTA firmware updater for Silicon Labs MCU (Bluetooth AppLoader OTA DFU)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "bleak>=0.22.0",
+]
+
+[project.scripts]
+si-ota-updater = "si_ota_updater.gui:main"
+
+[tool.setuptools.packages.find]
+include = ["si_ota_updater*"]
